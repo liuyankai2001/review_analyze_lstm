@@ -5,6 +5,7 @@ import config
 # 1.定义dataset
 class ReviewAnalyzeDataset(Dataset):
     def __init__(self,data_path):
+        # print(data_path)
         self.data = pd.read_json(data_path,lines=True,orient='records').to_dict(orient="records")
 
     def __len__(self):

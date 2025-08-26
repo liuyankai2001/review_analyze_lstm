@@ -1,7 +1,7 @@
 import jieba
 from tqdm import tqdm
 
-from src import config
+import config
 
 
 class JiebaTokenizer:

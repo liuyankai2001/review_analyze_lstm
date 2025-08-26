@@ -15,5 +15,5 @@ class ReviewAnalyzeModel(nn.Module):
         embed = self.embedding(x) # [batch_size, seq_len, embedding_dim]
         output,_ = self.lstm(embed) # [batch_size, seq_len, hidden_size]
         last_hidden = output[:,-1,:]
-        res = self.linear(last_hidden)
+        res = self.linear(last_hidden).squeeze(dim=1)
         return res #[batch_size, 1]
